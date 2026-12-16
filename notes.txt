@@ -1,2 +1,3 @@
 learning oci and aws
 learnig linux for cloud engineering
+Today I learned Git commit
